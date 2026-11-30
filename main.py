@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I swear I finished it, but autocorrect changed every 'public' to 'pubic', so I spent the night proofreading 30 pages."
+ENTRY = "I swear I finished it, but autocorrect turned every 'public' into 'pubic', so I spent the night proofreading 30 pages."
 
 
 def main():
